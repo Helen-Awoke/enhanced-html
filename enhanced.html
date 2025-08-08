@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dream Music Festival</title>
+</head>
+<body>
+
+    <header>
+        <h1>🎵 My Dream Music Festival 2025</h1>
+        <p>Welcome to the ultimate music experience! Explore, listen, watch, and register for your spot.</p>
+        <img src="multimedia/festival_logo.jpg" alt="Festival Logo" width="800">
+    </header>
+
+    <section>
+        <h2>Genres at the Festival</h2>
+        <ul>
+            <li>Pop</li>
+            <li>Rock</li>
+            <li>Jazz</li>
+            <li>Classical</li>
+            <li>Hip-Hop</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Top Artists</h2>
+        <ol>
+            <li>The weekend</li>
+            <li>Drake</li>
+            <li>Adel</li>
+        </ol>
+
+    <section>
+        <h2>Performance Schedule</h2>
+        <table border="1">
+                <tr>
+                    <th>Time</th>
+                    <th>Artist</th>
+                    <th>Stage</th>
+                </tr>
+                <tr>
+                    <td>6:00 PM</td>
+                    <td>The weekend</td>
+                    <td>Main Stage</td>
+                </tr>
+                <tr>
+                    <td>7:30 PM</td>
+                    <td>Drake</td>
+                    <td>Moonlight Stage</td>
+                </tr>
+                <tr>
+                    <td>9:00 PM</td>
+                    <td>Adel</td>
+                    <td>Sunset Stage</td>
+                </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Listen & Watch</h2>
+        <h3>Sample Song </h3>
+        <audio controls>
+            <source src="multimedia/sample-from.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <h3>Festivals--look</h3>
+        <video width="800" controls>
+            <source src="multimedia/festival_promotion.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <section>
+        <h2>Register for the Festival</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required autocomplete="name"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required autocomplete="email"><br><br>
+
+            <label for="favartist">Favorite Artist:</label>
+            <input type="text" id="favartist" name="favartist" placeholder="Who are you excited to see?" autocomplete="off"><br><br>
+
+            <label for="ticket">Ticket ID (Read-only):</label>
+            <input type="text" id="ticket" name="ticket" value="FEST-2025" readonly><br><br>
+
+            <label for="genre">Preferred Genre:</label>
+            <select id="genre" name="genre" required>
+                <option value="">--Select--</option>
+                <option value="pop">Pop</option>
+                <option value="rock">Rock</option>
+                <option value="jazz">Jazz</option>
+                <option value="classical">Classical</option>
+                <option value="hiphop">Hip-Hop</option>
+            </select><br><br>
+
+            <label for="time">Best Time to Attend:</label>
+            <input type="time" id="time" name="time" required><br><br>
+
+            <label for="feedback">Your Message:</label><br>
+            <textarea id="feedback" name="feedback" placeholder="Share your excitement..." rows="4" cols="30"></textarea><br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My Dream Music Festival. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
